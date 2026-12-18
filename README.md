@@ -1,6 +1,5 @@
 # PR Test Gap Reviewer
 
-**Designed by Tanu, built with help from Claude.**
 
 PR Test Gap Reviewer looks at a code change and tells you what is not tested.
 
